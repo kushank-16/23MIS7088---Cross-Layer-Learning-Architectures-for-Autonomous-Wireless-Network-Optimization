@@ -1,0 +1,24 @@
+\documentclass[tikz, border=10mm]{standalone}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\begin{document}
+\begin{tikzpicture}
+    \begin{axis}[
+        width=20cm, height=15cm,
+        tick label style={font=\fontsize{24}{28}\selectfont},
+        label style={font=\fontsize{24}{28}\selectfont},
+        title style={font=\fontsize{24}{28}\selectfont, pad=15pt},
+        title={End-to-End Delay vs Traffic Load},
+        xlabel={Traffic Load (Packets)},
+        ylabel={End-to-End Delay (sec)},
+        xtick={500, 700, 900, 1100, 1300, 1500},
+        legend style={font=\fontsize{20}{24}\selectfont, at={(0.02,0.98)}, anchor=north west},
+        ymajorgrids=true, xmajorgrids=true, grid style=dashed
+    ]
+        \addplot [mark=*, color=teal, line width=3pt, mark size=4pt] coordinates {
+            (500,0.1271) (700,0.1249) (900,0.1461) (1100,0.1339) (1300,0.1535) (1500,0.1531)
+        };
+        \addlegendentry{Proposed SCLRP}
+    \end{axis}
+\end{tikzpicture}
+\end{document}

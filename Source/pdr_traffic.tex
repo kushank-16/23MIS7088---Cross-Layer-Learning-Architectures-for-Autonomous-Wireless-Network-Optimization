@@ -1,0 +1,24 @@
+\documentclass[tikz, border=10mm]{standalone}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\begin{document}
+\begin{tikzpicture}
+    \begin{axis}[
+        width=20cm, height=15cm,
+        tick label style={font=\fontsize{24}{28}\selectfont},
+        label style={font=\fontsize{24}{28}\selectfont},
+        title style={font=\fontsize{24}{28}\selectfont, pad=15pt},
+        title={Packet Delivery Ratio vs Traffic Load},
+        xlabel={Traffic Load (Packets)},
+        ylabel={Packet Delivery Ratio (\%)},
+        xtick={500, 700, 900, 1100, 1300, 1500},
+        legend style={font=\fontsize{20}{24}\selectfont, at={(0.98,0.98)}, anchor=north east},
+        ymajorgrids=true, xmajorgrids=true, grid style=dashed
+    ]
+        \addplot [mark=*, color=teal, line width=3pt, mark size=4pt] coordinates {
+            (500,63.06) (700,63.86) (900,63.42) (1100,61.37) (1300,62.41) (1500,61.03)
+        };
+        \addlegendentry{Proposed SCLRP}
+    \end{axis}
+\end{tikzpicture}
+\end{document}

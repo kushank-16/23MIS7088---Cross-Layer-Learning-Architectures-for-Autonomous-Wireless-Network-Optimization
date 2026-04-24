@@ -1,0 +1,26 @@
+\documentclass[tikz, border=10mm]{standalone}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\begin{document}
+\begin{tikzpicture}
+    \begin{axis}[
+        width=20cm, height=15cm,
+        tick label style={font=\fontsize{24}{28}\selectfont},
+        label style={font=\fontsize{24}{28}\selectfont},
+        title style={font=\fontsize{24}{28}\selectfont, pad=15pt},
+        title={End-to-End Delay vs Traffic Load},
+        xlabel={Traffic Load (Packets)},
+        ylabel={End-to-End Delay (sec)},
+        xtick={500, 700, 900, 1100, 1300, 1500},
+        legend style={font=\fontsize{20}{24}\selectfont, at={(0.02,0.98)}, anchor=north west},
+        ymajorgrids=true, xmajorgrids=true, grid style=dashed
+    ]
+        \addplot [mark=*, color=teal, line width=3pt] coordinates {(500,0.1271) (700,0.1249) (900,0.1461) (1100,0.1339) (1300,0.1535) (1500,0.1531)};
+        \addlegendentry{Proposed SCLRP}
+        \addplot [mark=square*, color=blue, line width=2pt, dashed] coordinates {(500,0.0758) (700,0.0773) (900,0.0741) (1100,0.071) (1300,0.0694) (1500,0.0762)};
+        \addlegendentry{AODV}
+        \addplot [mark=triangle*, color=red, line width=2pt, dashdotted] coordinates {(500,0.161) (700,0.2675) (900,0.1746) (1100,0.1637) (1300,0.1448) (1500,0.1354)};
+        \addlegendentry{DSDV}
+    \end{axis}
+\end{tikzpicture}
+\end{document}

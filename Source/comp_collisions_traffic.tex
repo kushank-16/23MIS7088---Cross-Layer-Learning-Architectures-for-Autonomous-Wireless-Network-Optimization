@@ -1,0 +1,26 @@
+\documentclass[tikz, border=10mm]{standalone}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\begin{document}
+\begin{tikzpicture}
+    \begin{axis}[
+        width=20cm, height=15cm,
+        tick label style={font=\fontsize{24}{28}\selectfont},
+        label style={font=\fontsize{24}{28}\selectfont},
+        title style={font=\fontsize{24}{28}\selectfont, pad=15pt},
+        title={Packet Collisions vs Traffic Load},
+        xlabel={Traffic Load (Packets)},
+        ylabel={Collision Count (Packets)},
+        xtick={500, 700, 900, 1100, 1300, 1500},
+        legend style={font=\fontsize{20}{24}\selectfont, at={(0.02,0.98)}, anchor=north west},
+        ymajorgrids=true, xmajorgrids=true, grid style=dashed
+    ]
+        \addplot [mark=*, color=teal, line width=3pt] coordinates {(500,781.3) (700,1055.0) (900,1227.7) (1100,1404.0) (1300,1596.7) (1500,1585.7)};
+        \addlegendentry{Proposed SCLRP}
+        \addplot [mark=square*, color=blue, line width=2pt, dashed] coordinates {(500,0) (700,0) (900,0) (1100,0) (1300,0) (1500,0)};
+        \addlegendentry{AODV}
+        \addplot [mark=triangle*, color=red, line width=2pt, dashdotted] coordinates {(500,0) (700,0) (900,0) (1100,0) (1300,0) (1500,0)};
+        \addlegendentry{DSDV}
+    \end{axis}
+\end{tikzpicture}
+\end{document}

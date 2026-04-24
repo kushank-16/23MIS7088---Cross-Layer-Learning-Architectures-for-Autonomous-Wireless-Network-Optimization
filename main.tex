@@ -1,0 +1,826 @@
+\documentclass[a4paper,fleqn]{cas-dc}
+\usepackage[numbers]{natbib}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\usepackage{float}
+\usepackage{mathtools}
+\usepackage{booktabs}
+\usepackage{float}
+\usepackage{flushend}
+\usepackage{caption}
+\usepackage{graphicx}
+\usepackage{graphicx}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{amsmath}
+\usepackage{amssymb}  % Add this for \mathbb
+\usepackage{tikz}
+\usepackage{subcaption}
+\usepackage{placeins}
+\numberwithin{equation}{section}
+
+\begin{document}
+\let\WriteBookmarks\relax
+\def\floatpagepagefraction{1}
+\def\textpagefraction{.001}
+
+\shorttitle{Intelligent Intrusion Detection Framework}
+\shortauthors{S Gopikrishnan et~al.}
+
+\title [mode = title]{Cross-Layer Learning Architectures for
+Autonomous Wireless Network Optimization}                      
+
+
+\author[1]{Kushank G A}[orcid=0009-0003-4317-4967]
+\ead{kushankga16@gmail.com}
+\address[1]{School of Computer Science and Engineering, VIT-AP University, Amaravathi. Andhra Pradesh, India}
+
+
+\author[1]{Author-2} [orcid=0000-0001-9082-9012]
+\cormark[1]
+\ead{gopikrishnan.s@vitap.ac.in}
+
+
+\author[3]{Author-3} [orcid=0000-0001-9082-9012]
+\ead{gopikrishnan.s@vitap.ac.in}
+
+
+\cortext[cor1]{Corresponding author}
+
+\begin{abstract}
+Now think about how signals move across different network levels. Instead of working separately, layers can share information to adapt better. This method, called cross-layer learning, helps systems adjust on their own. It does not rely on fixed rules but uses combined data from various layers. Even though it looks complex, some versions are surprisingly straightforward. One idea shown here uses a microcontroller that only handles basic hardware layers. Information flows between physical, MAC, and network parts using minimal shared data. That setup keeps things lean while still allowing useful coordination. So while most systems swap lots of info back and forth, this path stays light on resources. Still, stronger results are possible because coordination across layers grows deeper. A fresh take on choice mechanics shapes this setup - built around minimal learning demands, brief training loads, and small amounts of human input required. Automated steering and data flow schemes shift based on changing network behavior. At its core lie concerns familiar during evaluation: how much power runs things, how steady it stays, along with overall speed delivered - showing results can emerge even when designs lack heaviness, without swamping exchange across layers.
+\end{abstract}
+
+\begin{keywords}
+Cross-Layer Optimization \sep 
+Autonomous Wireless Networks \sep 
+Machine Learning–Enabled Networking \sep 
+Reinforcement Learning \sep
+Federated Learning \sep 
+Energy-Efficient Routing \sep
+Intelligent Resource Allocation 
+\end{keywords}
+
+
+\maketitle
+
+
+
+\section{Introduction}
+With today’s wireless systems improving, smart tuning methods matter more than ever - especially when environments shift fast and change unpredictably. Since older design models keep layer work separate, leaving hidden connections unused, performance tends to lag behind. When lower levels talk directly to upper ones, aligning actions across physical, data link, and higher layers becomes possible. This shift opens ways to balance power, delay, and reliability better than before. Though new ideas emerge about boosting networks through learning-based designs across layers, real-world applicability stays unclear. Most approaches today rely heavily on extensive data sharing among nodes plus complex prediction algorithms. These traits make them challenging to adapt where resources are tight or environments change frequently
+\subsection{Research Objectives}
+Aiming here is setting up a straightforward way for different network layers to learn from one another. Wireless setups might adapt more smoothly - by passing along only essential pieces of information across physical, MAC, and network levels. Rather than moving heavy loads of data back and forth, as much of today’s approach still does, this version reduces pointless messaging. Smarter decisions around routing and handling incoming data could happen. Still, the whole structure remains less complex than before. Faster choices boost efficiency, yet speed caps growth. Simulations and basic wireless networks see most use, but heavy data could stall performance or reduce capacity.
+
+Another goal focuses on building a fast, learning-driven system that adjusts when network situations shift. Instead of relying on vast amounts of data or complex models, it uses what it sees happening in the network. Learning happens step by step, without constant retraining. Simplicity matters here - the design must fit well with standard simulation tools. Ease of setup plays a key role too. Focusing on compact wireless setups helps shape a learning system that adjusts routing and data shifts on the fly. It keeps processing effort minimal yet runs reliably even when data flow shifts or signal quality changes.
+
+This is not the case when the center changes to little things since the automated components simply ensure that systems are in place within wireless planes through the trajectory of energy manipulation. That was not the case in the recent past though because it is not about the speed at which one can get there it is rather the information behind the results, more important these days. Speed is not that pertinent, but what transpires is the flow of information, the discharge of batteries, the connections go to the utmost, etc all without any warning. Looking through the lines of the signals one can possibly see something having nothing to say: meshing occurs without being detected increasing the equipment life. The purpose changes to correct the deficiency inherent to an already existing literature, its fixation upon rapid data, instead of time-consuming outcomes and minimal energy usage, and teach less rational ways of driving wireless networks simultaneously.
+\subsection{Background and Context}
+Out in the open air, wireless systems now handle everything from movie streams to steady internet when it matters most. Instead of sticking to one layer at a time, scientists lately look at how layers talk together - using signals across different levels. When routes shift based on real-time traffic, or when access points tune themselves to avoid clutter, gains show up clearly. Layer by layer, working as a unit changes what works. On top of that, methods like reinforcement learning or heuristic tuning now help manage networks in smart ways. Still, most current fixes add too much trouble and burden, making them hard to use well in tight, wireless spots.
+\subsection{Research Challenges and Opportunities}
+Looking below, chances are good we can shape something smarter using cross-layer learning. Instead of just copying old ideas, building tiny prediction tools might help networks run themselves while saving power. Moving forward, cutting down on layer chatter could make things smoother too. Still, new methods need to adjust quickly when conditions shift unexpectedly. On less optimistic notes, keeping systems steady while sharing little data isn’t straightforward at all. Then there's the weight of rising network scales pressing down on performance. In the end, balancing speed against accuracy gets harder before it gets clearer. Still, handling many energy-related goals at once brings real difficulties. Things get tougher when things like power use, speed, and stability must line up just right. Fixing this means building smart systems - ones that stay clear, shift well, yet fit neatly across different layers.
+\section{Literature Survey}
+\subsection{Cross-Layer Routing and Optimization Techniques}
+R1 suggests some cross-layer network structure to combine with physical-layer channel quality and network-layer forwarding option to augment the dependability of communication in the cross-detrimental wireless networks\cite{R1}. The outcome of the choice of routing plans is the choice of the routing plans by the indicators of the quality of the links, the remaining energy, and the congestion statures which cause the routing plan to adaptively respond to different channel situations. The greatest advantage of this technique compared to the other techniques is that it can make a great contribution in enhancing the ratio of delivering of packets and decreasing retransmission through the use of physical-layer real time information. The structure also implies some high inter-layer flow of information at periodic basis, which takes part in the overhead of signaling. This is an addictive dependency and renders it impossible to scale and less applicable to large networks or to any energy-constrained implementation of wireless sensors.
+
+R2 proposes a cross-layers IoT communications network that delivers machine-learning based routing choices using a protocol that implements security concerns in order to maximize power consumption and information privacy. The given architecture is comprised of the behavior of access of MAC-layer, routing choices and adaptive security parameter\cite{R2}. The latter is particularly powerful in the sense that it does not call upon radical redesign of protocols in order to provide an incentive of the two-way trade off between energy consumption and security. Machine learning incorporation however makes the computation difficult and consumes more memory. Moreover, the medium computing capacity assumed in the framework also applies to both sensor or in edge node and hence cannot be adapted to utilize in wireless sensor networks with the strict resource requirement.
+
+R3 is analytic examination and the procedure of cross stratum architecture methodologies of ad hoc wireless networks\cite{R3}. The paper analytically looks at the interaction between the physical layer and MAC layer and network layer and the cross-layer co-ordination that enhances the responsiveness to the topology change and fluctuation of the traffic. One of the strongest sides of the work is a well-organized taxonomy that makes the comparison of the strategies of cross-layers and analysis easier. Nonetheless, no specific optimization/learning algorithm is presented in the study. It also shows that numerous of the existing models of cross-layer are complex, are deeply entangled, and perhaps can hardly be applied to a lightweight or autonomous wireless network.
+
+The R4 gives a survey on the AI-based cross-layer routing algorithms on IoT based wireless sensor networks, mainly in energy-efficient and smart decision making\cite{R4}. As shown by the survey, the combination of artificially intelligence in cross-layers of information has radical impact on the network lifetime, the percent of deliveries of packets, and distribution of loads. This is quite a considerable strength of this work as routing metrics and learning processes are viewed in the holistic approach with references to different situations in the network. Although, as the survey indicates, most of the available techniques are based on centralized computation or computationally-intensive models, which pull voltage on available resources in resource-constrained and decentralized wireless networks, some techniques nevertheless can be applied.
+
+R5 suggests a cross-layer optimization scheme of MAC, which is based on the comprehensive scheme of deep reinforcement learning, that will maximize achievable data rates in the community of jamming assaults\cite{R5}. The on-the-fly feedback of the dynamically varying actions of the learning agent defines the determination of decisions of transmission schedule according to the pattern of interference observed, channel conditions, and network feedback. The main strength of the solution is that such is very susceptible to malicious interference, and a better spectral exploitation. The training of the deep neural network is, however, very complex, the convergence time and the energy consumed are increased. These weaknesses render the scheme inappropriate to low powered wireless devices and also dynamical network systems.
+
+R6 proposed an AI-assisted federated edge learning scheme in cross-layer optimization in the next-generation wireless networks\cite{R6}. A combination of federated learning, optimization of MAC-layer, and optimization of physical-layer is the core of this reference architecture that attempts to minimize the number of retransmissions and implement more energy-efficient optimization. The other strong aspect of the framework is distributed learning paradigm that reduces the degree of raw data sharing and privacy protection. The strategy however presupposes the high level infrastructure service and close cooperation between edge nodes. This complicates the system far too much and is only applicable to small size networks and in computer simulation academic settings.
+
+R7 offers a federated deep learning framework to cell-free wireless networks to prepare the cell-free access point choice and transmission precoding jointly\cite{R7}. The learning activities are allocated to the network entities such that the processing centralization is minimized to ensure good performance. The primary benefit of this solution is that it is able to provide almost a centralized performance with higher scalability and lower latency and the heightened security of the decentralized learning. On the one hand, however, the framework is based on the deep machine of reinforcement learning and on the other than result in an enhanced computation and lowered adaptability to the lightweight wireless network application.
+
+\subsection{Federated Learning and Distributed Learning-Based Approaches}
+R8 can be applied to machine learning optimization optimization of large scale wireless networks particularly in learning based optimization of non-convex and dynamic optimization problems\cite{R8}. The paper determines the ability of reinforcement learning, federated learning and graph methods to substitute the classical optimization in the wireless design of the cross layers. This kind of systematic of the positive role of learning-based optimization to the adaptability as well as the efficiency of the complex and time-varying networks is one of the major strengths of this piece. Nevertheless, the vast majority of methods mentioned there would require an impressive amount of the computing power, dense networks, and many number of the edge units to be applicable to the small and medium-scale wireless systems cross-layer optimisation.
+
+R9 produces a systematic literature review of overtheair technologies of federated learning wireless networks, and concentrates on shortcomings of global model aggregation having the superposition property of wireless networks\cite{R9}. The given solution has a significant effect on the distributed learning and ensures that the communication latency and the memory consumption are minimized. The strength of the strategy lies in the fact that it is applicable in edge learning in real time and optimization of a large scaled wireless emanation. Nevertheless, as the paper shows, the model has certain natural drawbacks in the following way: the distortion of the model by the channel fading, the concentration of the noise and the possibility to check only one model update are also vital limitations considering the power and reliability in the circumstances of the instability or high dynamics in a wireless environment.
+
+R10 records an overall perspective of the system of federated learning, applications, and open-ended applications of applications on various disciplines, including the wireless communication systems\cite{R10}. The article highlights the reality that the federated learning can be applied to support the distributed intelligence even without the need to transmit the information or enhance the speed of information flow at a central location. Its primary benefit lies in the fact that it determines the efficiency of communication, heterogeneity of the systems and the convergence problems that have been presented to the settings of the wireless networks. It has however, been found to be rather application-neutral and has no explicit cross-layer routing and transmission optimization which means that there are no loopholes in realistic control mechanisms under an autonomous state of a wireless network to improve its performance.
+
+R11 suggested federated reinforcement learning based wireless sensor network secure routing architecture that covers decentralized learning and energy-wise decision making\cite{R11}. At the local level, observations will allow the routing agent to obtain new best data forwarding pattern and avoid as much as possible information interchange among nodes. The major benefit of this approach is that it will raise the security attacks resistance and energy consumption efficiency with the aid of distributed learning. The framework is however associated with additional training overhead as well as relative network topology stability. This renders it fixed in highly dynamic or floating in a network of ad hoc wireless networks where the topology is altered on a regular basis.
+
+R12 implies an extreme reinforcement-based learning-based optimization program of the IoT networks of the MAC parameter\cite{R12}. The proposed model has a dynamical control on contention windows and channel access parameters according to the perceived traffic loads and the rate of collision and network state information. The large benefit of this scheme can be to achieve increased efficiency of power and minimal packet delay without adjusting the current MAC protocols. Nonetheless, the use of deep neural networks is associated with extra computations and memory. This limits it to sensor nodes the resources of which are incredibly constrained and convergence time with a fast evolving traffic.
+
+R13 suggests probabilistic non-deterministic cross-layer routing therapy of opportunistic IoTs framework based on the incorporation of the physical layer of quality of links with the MAC layer of buffer integrity with network layer of remaining energy into the routing algorithm\cite{R13}. The scheme that the paper puts forward is that the forwarding nodes are chosen based on the metric that is configured on the probability on the basis of enhancing reliability in the provision of data in the intermittent connectivity. The advantages of such a method are that, it is elastic to sparse and delay tolerant environments. Possibly, probabilistic routing decisions are however, slow convergence criteria which have inconsistent performance. Besides, this also jeopardizes increased delay and control overheads when the pattern of network topology and traffic are changing at high rates.
+
+R14 suggests that the federated learning-based system of resources distribution could be applied to the wireless network that expects the opportunity to equalize the optimization of the network, and network users will not forget about the privacy of their information\cite{R14}. Topology assists the network nodes to utilize best patterns of resources allocation without any regard of raw data. Among the greatest benefits it can be mentioned that the degree of scalability is greater and it is also accompanied by reduced communication overheads as compared to centralized learning models. The convergence and lagging behind issues are however very high. Other variations (local data variations, channel variations and node variations) may also worsen performance in learning since learning based on immense variants both dynamic and wireless becomes ineffective.
+\subsection{Energy Efficiency, Security, and Autonomous Optimization}
+The R15 suggests to integrate the lightweight encryption mechanism and the machine learning invoked decision making into the framework and implementation of the IoT networks to create the cross layer system that will be safe and energy efficient\cite{R15}. the framework coordinates the routing and access control and security parameters of cross-layer information at the same time to minimize the energy consumption and information confidentiality. The advantage of such a process is the fact that it is possible to balance the requirements of security and life-time of the network and does not have to indulge into the intricate process of cryptography. Non however, a combination of the learning mechanisms with the security mechanisms may create complexity in the protocol, and, overhead of coordination. This is small in regards to scaling and is characterized by latency of high dynamic wireless systems in situations where a significant amount of topological transitions exists.
+
+The R16 provides Cross-layer energy consumption framework of IoT systems, which is able to predict accurately the lifetime of IoT systems i.e. performance efficiency\cite{R16}. The proposed model will be indicative of the interaction between the physical and MAC and network layers to determine the energy consumptions in different situations of traffic and routing. The most important feature of dissimilarity of this work is the critical and detailed analysis of difficulties related to the cross layer energy and assistance in the development of the protocols. However the framework does not include the independent optimization and learning processes that extensively entail a bit of analysis and assessment and only integrates the implementation of the framework once it comes to self optimizing wireless network.
+
+R17 is implied in the reinforcement learning based routing scheme in addition to the energy balancing schemes in wireless sensor networks\cite{R17}. The nodes can adjust routing process depending on the malesable energy, traffic load and learnt network behaviour in the proposed scheme. The primary benefit of such strategy is that the adaptive and balanced consumption across the nodes will cause the increase in the lifetime of the network. However, when parameter tuning comes in question the linkage of rewards design is very fundamental in the learning performances. Poor configuration leads to sluggish convergence or erratic routing behaviour particularly in case dynamic network state is detected.
+
+R18 has introduced an artificial intelligence based congestion control and routing scheme wherein the data provided in the cross layer is used to achieve the overall improved performance of the network\cite{R18}. The proposed system is based on the premises of the learning based congestion detection and ad-hoc routing decision as well as the impact of the lost packet loss and delay on the other hand. The main advantage of such approach will be the throughput and latency performance enhanced depending on the state of the traffic. However the framework presents extra computing cost to the task in the continuous learning process and monitoring process. The outcome of this cause is increased energy consumption and low practicability of wireless sensor network of light power and lightweight simulation environment.
+
+R19 proposes reinforcement learning using a profound energy optimisation in explicit reference to failures and network instability of nodes\cite{R19}. The learning agent is dynamic in repenting routing and transmission decisions in such a way that a connectivity is achieved when there is waywardness, and he incurs at least a cost in terms of energy consumption. The most positive standpoint of this measure is flexibility and stability of the network during the location of the inappropriate circumstances. It is however, extremely cumbersome computation and training overhead as it is done with the deep learning models. Such requirements mean that they can be applied in only resource limited wireless networks. and reduces the converging time.
+
+R20 suggests Lightweight cross layer routing scheme, which is established on the idea of the improvement of the provided energy consumptions to wireless sensor networks, which are founded on the concept of learning\cite{R20}. The original sentence of the innovation is of a mere way of achieving this via simplified learning modalities and minimal parameter exchange amid the layer with the purpose of having minimal overhead to the adaptive routing decisions and has also the capability to the adaptive routing choices. Among benefits that the technique can introduce to this method, the low computational and signaling cost is being introduced to make the technique able to be deployed in small-scale and resource-constrained networks. The gain in the realms of performance due to the form of throughput and delay are however fair as it were as compared to the ones that are founded on the deep learning architecture that makes known the presence of a trade-off between simplicity and the most optimum performance.
+\caption{Comparative Analysis of Related Works}
+\begin{table*}[htbp]
+\centering
+\caption{Comparative Analysis of Related Works}
+\label{tab:literature}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|c|p{3.1cm}|p{3.1cm}|p{3.1cm}|p{3.1cm}|}
+\hline
+\textbf{Ref.} & \textbf{Method Proposed} & \textbf{Techniques Used} & \textbf{Issues Resolved} & \textbf{Limitations} \\
+\hline
+\cite{R21} & Federated secure routing framework & Federated RL, trust modeling & Secure and energy-efficient routing & Training overhead, coordination complexity \\
+\hline
+\cite{R22} & DRL-based MAC optimization & PPO-based DRL, MAC tuning & Reduced contention and improved throughput & High training complexity \\
+\hline
+\cite{R23} & QoS-aware RIS-assisted routing & Fuzzy logic, DRL, RIS control & Improved secrecy and energy efficiency & High computational overhead \\
+\hline
+\cite{R24} & Cross-layer energy modeling & Multi-layer energy analysis & Accurate lifetime estimation & No autonomous optimization \\
+\hline
+\cite{R25} & DRL-based energy optimization & DDQN, power control & Energy-efficient communication & Slow convergence in dynamic networks \\
+\hline
+\cite{R26} & AI-based congestion control & GAN clustering, ACO routing & Reduced congestion and packet loss & Increased protocol complexity \\
+\hline
+\cite{R27} & RL-based MAC protocol & Deep Q-learning, duty cycling & Improved energy efficiency & Hyperparameter sensitivity \\
+\hline
+\cite{R28} & DRL-based cross-layer backhaul & DRL, resource allocation & Robust link recovery & Unsuitable for low-power nodes \\
+\hline
+\cite{R29} & Energy-efficient Open RAN control & PPO, intelligent controllers & Reduced RAN energy consumption & Infrastructure dependency \\
+\hline
+\cite{R30} & AI-driven routing and aggregation & DQN-based clustering & Balanced energy consumption & Scalability limitations \\
+\hline
+\end{tabular}
+\end{table*}
+
+\subsection{Research Gaps}
+Despite such notable successes in the process of the cross-layer optimization and learning wireless networking, there are gaps in research. Recent cross-layer learning models are more likely to depend on the fact that the inter-layer data transfer of parameters is large, which maximizes signaling, and causes reduced scalability. The vast majority of learning-based solutions are complex models that cannot be used with very lightweight simulation deployment or networks in which there are resource constraints. Also, most of the studies concentrate on the throughput or latency achievement and do not pay much attention to the stability-related measures such as energy consumption per packet, long-run network character, etc. Minimal inter-layer information exchange simplified cross-layer learning frameworks are under-explored as well to balance the effect of decision performance, energy performance and stability.
+\subsection{Motivation}
+The motivation for this research arises from the need for practical and efficient cross-layer learning solutions that can be realistically deployed and simulated in constrained wireless environments. While existing works demonstrate the benefits of cross-layer optimization and learning-based control, their complexity and overhead reduce applicability in academic simulations and small-scale networks. There is a strong need for lightweight learning architectures that maintain the advantages of cross-layer interaction while minimizing parameter transfer and training requirements. Additionally, focusing on energy efficiency and stability alongside performance motivates the development of a balanced optimization framework suitable for sustainable wireless network operation.
+\subsection{Problem Statement}
+The current cross-layers architecture of the wireless networks optimization schemes are defined by the complexity level, the high inter-layer exchange of the parameters, and the high level of training costs. These restrictions reduce the efficiency of making decisions and reduces applicability in resource constrained or small medium size network environment. Moreover, the existing strategies are more predisposed to throughput improvement and do not pay serious attention to the indicators of stability and energy efficiency, which can also be significant in long-term network operation. Therefore, a simplified design based on a cross-layer learning framework that can be able to optimize the routing and transmission decisions by itself that only slightly exchanges parameters is needed. The framework should identify a balanced performance with regard to energy consumptions and stability and the entire network performance with real simulative conditions.
+
+
+
+\section{Proposed Work}
+
+\subsection{Overview}
+This project is a novel and lightweight method of cross-layer learning which will be applied to optimise a mobile wireless network's ability to deliver data. The primary goal of this work is to create a simplified method of creating a cross-layer design to improve routing and data transmission rates through the use of a single routing method. Current systems have had too many parameters passed between layers at a high cost in terms of computation time and decision making speed; hence, the proposed system reduces these parameters being passed between layers to only include those that are required for data routing and transmission.
+
+The new wireless architecture will provide significant improvements in performance by allowing for the use of a common learning module when optimising the physical, MAC layer and routing layers. By avoiding the large overheads and delays that are associated with excessive amounts of proactive broadcast traffic, the proposed architecture is based on a reactive (on-demand) routing model. The learning module will collect data related to the channel state, the transmit power level and the queues of nodes whenever data is to be sent from one node to another, and use this data to generate new paths and to calculate new power levels for sending data from one node to another. Thus, the learning module is able to scale with respect to deployment methodology through being very distributed, and additionally, it will be completely independent of a centralised control method.
+
+Our proposed system provides an optimal resource allocation solution that balances the various performance measures (i.e. battery power consumption, success rate of package delivery, and overall stability or reliability of the mobile wireless network) for each of the three components. In addition, there is no longer a need for a centralised controller for the learning module or the routing algorithms used by the nodes.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.5\textwidth]{figures/system_overview.png}
+\caption{Overview of the proposed Cross-Layer Learning Architecture}
+\label{fig:simulation}
+\end{figure*}
+
+
+\subsection{System Model}
+
+A wireless network is typically made up of $N$ sensor nodes that are distributed throughout geographic areas. The nodes, where $i = 1, 2, \ldots, n$ and $n$ is equal to the total number of sensor nodes, can all communicate with each other, accept data packets, and send data to the other nodes in the network. Nodes will interact with each other using wireless links that will be dependent upon the signal strength, noise present within the environment, and distance between each node.
+
+Every node will typically have three fundamental metrics that affect the overall performance of the network. These metrics consist of: the amount of remaining energy in the node, the queue length of the node, and the link quality between the nodes who are communicating with each other.
+
+The overall energy consumed by a node will be calculated as a result of its transmitter and receiver operations. Accordingly, the total energy consumed by the node $i$ at some point in time $t$ is represented as $E_{i}, E_{i}(t) = E_{\mathrm{tx}} + E_{\mathrm{rx}} + E_{\mathrm{idle}}$.:
+\begin{equation}
+E_i(t) = E_{tx}(i, t) + E_{rx}(i, t) + E_{idle}(i, t)
+\label{eq:sys_energy}
+\end{equation}
+
+The communication reliability between two nodes is captured by the link quality $L_{ij}$, which is evaluated based on the Signal-to-Interference-plus-Noise Ratio relative to a baseline target:
+\begin{equation}
+L_{ij} = \frac{SINR_{ij}}{SINR_{target}}
+\label{eq:sys_link}
+\end{equation}
+
+To represent the congestion level at the MAC layer, the queue utilization $U_i$ of node $i$ is calculated as the ratio of current queued packets to the maximum queue capacity:
+\begin{equation}
+U_i = \frac{Q_{current}^{(i)}}{Q_{max}^{(i)}}
+\label{eq:sys_queue}
+\end{equation}
+
+The total transmission delay $D_{ij}$ across a link consists of the transmission delay, propagation delay, and the queuing delay at the source node:
+\begin{equation}
+D_{ij} = \frac{L_{packet}}{R_{ij}} + D_{prop} + D_{queue}^{(i)}
+\label{eq:sys_delay}
+\end{equation}
+
+The network throughput $T_h$ represents the data transmission efficiency, defined by the ratio of successfully delivered packets to the total time taken:
+\begin{equation}
+T_h = \frac{P_{success}}{T_{total}}
+\label{eq:sys_throughput}
+\end{equation}
+
+Finally, the overall performance of the cross-layer system is optimized using the objective function $\mathcal{F}$, which seeks to maximize throughput while minimizing energy consumption and delay using weighting coefficients $\alpha, \beta, \gamma$:
+\begin{equation}
+\max \mathcal{F} = \sum_{i=1}^{N} \left( \alpha T_h^{(i)} - \beta E_i - \gamma D_{ij} \right)
+\label{eq:sys_objective}
+\end{equation}
+
+
+\subsection{Phase One: Network State Collection}
+In the first part of our proposed framework we want to gather and organize all the current information regarding the Network so that it will allow us to make intelligent decisions. Since wireless networks constantly change their state as a result of the changing traffic patterns, variations in how well the channel works and variations in the amount of power each node has available will require accurate and timely collection of all network parameters to provide us the ability to perform efficient cross layer optimization. Collection and integration of the information from the different layers into one cohesive representation of the state of the network will assist the learning module in determining what optimization strategy to implement.
+
+Each node in the network will continuously gather information on both its internal state and the state of its external environment. Internal states will include things like residual battery power and queue lengths, while external states will consist of the quality of the links to neighboring nodes as well the condition of the transmission medium between them and their neighboring nodes. The energy used by a node is separated into two different components based on either transmitting or receiving data. The amount of power, $P_{tx}$, and the time, $T$, over which a node transmits data will define how much energy is used when transmitting: 
+\begin{equation}
+E_{tx} = P_{tx} \times T
+\label{eq:p1_etx}
+\end{equation}
+Similarly, the energy consumed during data reception is defined as:
+\begin{equation}
+E_{rx} = P_{rx} \times T
+\label{eq:p1_erx}
+\end{equation}
+The residual energy ratio, which prevents nodes with lower energy from excessive participation, is defined as:
+\begin{equation}
+R_e = \frac{E_{residual}}{E_{initial}}
+\label{eq:p1_energy_ratio}
+\end{equation}
+
+Queue utilization is calculated using Equation \ref{eq:sys_queue}, which reflects the congestion level at each node and helps in avoiding overloaded nodes during data transmission. 
+
+The communication quality between nodes is measured using the link quality parameter defined in Equation \ref{eq:sys_link}. To further refine this, the raw Signal-to-Interference-plus-Noise Ratio, SINR, is calculated as:
+\begin{equation}
+SINR_{ij} = \frac{P_{rx}}{N_0 + I}
+\label{eq:p1_sinr}
+\end{equation}
+From this, we derive the probabilistic link reliability $R_{link}$:
+\begin{equation}
+R_{link} = 1 - e^{-\lambda \cdot SINR_{ij}}
+\label{eq:p1_reliability}
+\end{equation}
+High link quality values indicate stable communication links, while lower values indicate unreliable connections. By incorporating this parameter into the network state, the system can avoid selecting weak links that may lead to packet loss or retransmissions.
+
+In addition to energy and link quality, delay is also considered as a key parameter for state construction. The delay experienced at each node is determined using Equation \ref{eq:sys_delay}. This allows the system to identify nodes with high latency. The integration of delay information ensures that time sensitive data can be transmitted efficiently.
+
+To measure transmission success, we formally define the Packet Delivery Ratio, PDR:
+\begin{equation}
+PDR = \frac{P_{received}}{P_{sent}}
+\label{eq:p1_pdr}
+\end{equation}
+And the instantaneous throughput $T_{inst}$ is:
+\begin{equation}
+T_{inst} = \frac{Bits_{delivered}}{T_{window}}
+\label{eq:p1_throughput_inst}
+\end{equation}
+
+The collected parameters are combined to form a comprehensive state vector $\mathcal{S}$ that represents the overall condition of the network:
+\begin{equation}
+\mathcal{S}_i(t) = \{R_e(t), U_i(t), R_{link}(t), D_i(t), PDR(t)\}
+\label{eq:p1_state_vector}
+\end{equation}
+To ensure normalization across varied scales, each feature $x$ in the state vector is min-max normalized:
+\begin{equation}
+x_{norm} = \frac{x - x_{min}}{x_{max} - x_{min}}
+\label{eq:p1_normalization}
+\end{equation}
+
+This state vector is updated periodically to reflect the dynamic nature of wireless communication. To ensure scalability, the state collection process is designed to operate in a distributed manner. Each node performs local computation and shares only essential information with neighboring nodes. 
+
+\begin{algorithm}[H]
+\caption{Phase 1: Network State Collection}
+\begin{algorithmic}
+\STATE Initialize network nodes $N$ and define parameter thresholds
+\FOR{each node $i \in N$}
+    \STATE Measure $E_{tx}$ and $E_{rx}$
+    \STATE Compute residual energy ratio $R_e$
+    \STATE Calculate queue utilization $U_i$
+    \STATE Determine SINR and probabilistic link reliability $R_{link}$
+    \STATE Measure node and link delay $D_{ij}$
+    \STATE Collect throughput $T_{inst}$
+    \STATE Compute packet delivery ratio $PDR$
+    \STATE Normalize all collected parameters
+    \STATE Form state vector $\mathcal{S}_i(t)$
+    \IF{$R_e < Threshold_{energy}$}
+        \STATE Flag node as critical battery state
+    \ENDIF
+    \IF{$U_i > Threshold_{congestion}$}
+        \STATE Mark node to trigger backoff mechanism
+    \ENDIF
+    \STATE Exchange normalized state vector $\mathcal{S}_i(t)$ with single-hop neighbors
+    \STATE Filter unstable links based on $R_{link}$ values
+    \STATE Update local state table with neighbor information
+    \STATE Store state vector for the Phase 2 learning module
+\ENDFOR
+\STATE Return updated global network state representation
+\end{algorithmic}
+\end{algorithm}
+
+
+\subsection{Phase Two: Cross Layer Learning Module}
+Phase two will consist of using an intelligence-based learning method for intelligent processing of network state information that have been gathered in the first phase. The information processed during this phase will serve as the basis for decision-making within the system as it learns how to make optimal routing and resource allocation decisions based on changing network conditions in real time. The learning module will receive the state vector developed during phase one and use this data to process a variety of parameters and determine the appropriate decision for each individual node.
+
+The learning process will improve the long-term performance of the network by continuously adapting to changes in the environment through ongoing evaluation and analysis. Each of the actions to take will be assessed against a reward and will provide positive feedback for making good decisions. Unlike static systems, the proposed architecture introduces a \textbf{Dynamic Reward Weighting} mechanism. The weights assigned to energy $w_1$, delay $w_2$, and reliability $w_3$ adapt based on the node's residual energy status:
+\begin{equation}
+w_1(t) = \begin{cases} 
+0.7 & \text{if } R_e < 0.3 \\
+0.3 & \text{otherwise}
+\end{cases}
+\label{eq:p2_dynamic_weight}
+\end{equation}
+
+The total reward $R(s, a)$ is a dynamically weighted sum of these multiple factors:
+\begin{equation}
+R(s, a) = w_1(t) \cdot R_{energy} + w_2(t) \cdot R_{delay} + w_3(t) \cdot R_{pdr}
+\label{eq:p2_reward_total}
+\end{equation}
+
+The energy component of the reward is designed to penalize nodes with excessive energy usage, promoting longevity:
+\begin{equation}
+R_{energy} = \log(1 + \mu \cdot R_e)
+\label{eq:p2_r_energy}
+\end{equation}
+The delay component of the reward is derived inversely to reflect the latency experienced at each node:
+\begin{equation}
+R_{delay} = \frac{1}{1 + D_{ij}}
+\label{eq:p2_r_delay}
+\end{equation}
+Reliability is incorporated using the packet delivery ratio. A higher PDR indicates stable communication:
+\begin{equation}
+R_{pdr} = PDR^2
+\label{eq:p2_r_pdr}
+\end{equation}
+
+The learning module operates as a Q-learning agent, updating the value of an action $Q(s, a)$ using the Bellman equation:
+\begin{equation}
+Q_{new}(s,a) = Q(s,a) + \eta \left[ R(s,a) + \gamma \max_{a'} Q(s',a') - Q(s,a) \right]
+\label{eq:p2_q_update}
+\end{equation}
+Where $\eta$ is the learning rate and $\gamma$ is the discount factor. To balance exploration of new routes and exploitation of known good routes, we use an $\epsilon$-greedy policy with exponential decay:
+\begin{equation}
+\epsilon(t) = \epsilon_{min} + (\epsilon_{max} - \epsilon_{min})e^{-\lambda t}
+\label{eq:p2_epsilon}
+\end{equation}
+
+The probability of transitioning from state $s$ to $s'$ given action $a$ is estimated using a softmax function over the Q-values:
+\begin{equation}
+P(a|s) = \frac{\exp(Q(s,a)/\tau)}{\sum_{k} \exp(Q(s,a_k)/\tau)}
+\label{eq:p2_trans_prob}
+\end{equation}
+Where $\tau$ represents the temperature parameter controlling selection randomness. The overarching objective function $J(\theta)$ aims to maximize the expected discounted reward over time:
+\begin{equation}
+J(\theta) = \mathbb{E}_{\pi} \left[ \sum_{t=0}^{\infty} \gamma^t R_t \right]
+\label{eq:p2_objective}
+\end{equation}
+
+To ensure stability in dynamic environments, the learning rate $\eta$ adapts over time:
+\begin{equation}
+\eta_{t+1} = \frac{\eta_0}{1 + \delta \cdot t}
+\label{eq:p2_eta_adapt}
+\end{equation}
+The output of this phase is an optimized action set that defines the optimal policy $\pi^*$, defining routing preferences:
+\begin{equation}
+\pi^*(s) = \arg\max_a Q(s,a)
+\label{eq:p2_policy}
+\end{equation}
+
+The learning module operates in a distributed manner, where each node independently evaluates its actions based on local state information. This reduces dependency on a central controller and improves scalability.
+
+\begin{algorithm}[H]
+\caption{Phase 2: Cross Layer Learning Module with Dynamic Weights}
+\begin{algorithmic}
+\STATE Initialize $Q(s,a)$ table with zeros for all state-action pairs
+\STATE Set initial learning parameters
+\STATE Receive normalized state vector $\mathcal{S}_i(t)$ from Phase One
+\FOR{each learning episode}
+    \STATE Determine exploration rate $\epsilon(t)$
+    \STATE Select action $a$ using $\epsilon$-greedy policy or Softmax probability
+    \STATE Check residual energy ratio $R_e$
+    \STATE Adjust Dynamic Weights $w_1, w_2, w_3$
+    \STATE Execute action $a$
+    \STATE Evaluate $R_{delay}$
+    \STATE Evaluate $R_{energy}$
+    \STATE Incorporate reliability $R_{pdr}$
+    \STATE Calculate dynamic Total Reward $R(s, a)$
+    \STATE Observe the new resultant state $s'$
+    \STATE Update Q-value $Q_{new}(s,a)$ using Bellman equation
+    \STATE Adapt learning rate $\eta$ for next iteration
+    \STATE Update current state $s \leftarrow s'$
+    \STATE Exchange updated decision information with neighboring nodes
+    \IF{convergence criteria is met}
+        \STATE Break learning loop
+    \ENDIF
+\ENDFOR
+\STATE Extract the final optimized policy $\pi^*(s)$
+\STATE Return optimized decision policy for routing and resource allocation
+\end{algorithmic}
+\end{algorithm}
+
+
+\subsection{Phase Three: Adaptive Routing and Resource Allocation}
+The third step of the developed framework is focused on executing the routing decisions made in the learning stages by effectively allocating the network's resources to achieve those optimized decisions. The primary objective of this step is to deliver data with zero faults while using as little energy as possible and minimizing network congestion.
+
+The actual routing procedure begins with converting the optimal policy to an actual routing probability, $P_{routing}$ for each of its neighbouring candidates, $j$.
+
+\begin{equation}
+P_{routing}(j) = \frac{\exp(\pi^*(a_j)) \times E_j}{\sum_{k \in N} \exp(\pi^*(a_k)) \times E_k}
+\label{eq:p3_prob}
+\end{equation}
+To ensure balanced load distribution, we define a composite link cost $C_{ij}$ incorporating the link quality and the inverse of the residual energy:
+\begin{equation}
+C_{ij} = \frac{1}{R_{link}} + \frac{\omega}{R_e(j)}
+\label{eq:p3_cost}
+\end{equation}
+
+In addition to routing decisions, resource allocation plays a critical role. The transmission power is adaptively adjusted to conserve energy while maintaining required link quality. Based on queue utilization $U_i$, the preliminary power adjustment $P_{tx}^{adj}$ is scaled:
+\begin{equation}
+P_{tx}^{adj} = P_{base} \times (1 + \kappa \cdot U_i)
+\label{eq:p3_power}
+\end{equation}
+
+However, aggressive power reduction in sparse topologies can lead to node isolation. Therefore, we introduce a \textbf{Connectivity-Aware Power Scaling} constraint. We first define the local neighbor density $\mathcal{N}_i$:
+\begin{equation}
+\mathcal{N}_i = \left| \{ j \in N : R_{link}(i,j) > R_{th} \} \right|
+\label{eq:p3_neighbor_density}
+\end{equation}
+We then establish a minimum safe power floor $P_{min\_safe}$ based on this density to prevent isolation:
+\begin{equation}
+P_{min\_safe} = \begin{cases} 
+P_{low} & \text{if } \mathcal{N}_i \geq D_{dense} \\
+P_{high} & \text{otherwise}
+\end{cases}
+\label{eq:p3_safe_power}
+\end{equation}
+The final constrained transmission power $P_{tx}^*$ executed by the physical layer ensures the node remains connected to the network:
+\begin{equation}
+P_{tx}^* = \max(P_{tx}^{adj}, P_{min\_safe})
+\label{eq:p3_final_power}
+\end{equation}
+
+To anticipate the reliability of the chosen path, the Expected Transmission Count, ETX, is calculated:
+\begin{equation}
+ETX_{ij} = \frac{1}{PDR_{ij}}
+\label{eq:p3_etx}
+\end{equation}
+The predicted residual energy of a node after executing a multi-hop route is formulated as:
+\begin{equation}
+E_{res}^{new} = E_{res} - (E_{tx}^* \times H_{count})
+\label{eq:p3_energy_new}
+\end{equation}
+We also define a path stability index $\Psi$, ensuring the chosen route can withstand dynamic shifts:
+\begin{equation}
+\Psi = \min(R_{link}^{(path)}) \times \bar{R_e}^{(path)}
+\label{eq:p3_stability}
+\end{equation}
+Finally, the optimal path $Path^*$ chosen for data transmission minimizes the cumulative link costs while satisfying the stability constraint:
+\begin{equation}
+Path^* = \arg\min_{Path} \sum_{(i,j) \in Path} C_{ij} \quad \text{s.t.} \quad \Psi \geq \Psi_{th}
+\label{eq:p3_optimal_path}
+\end{equation}
+
+The routing and resource allocation decisions are continuously updated based on real time network conditions. The integration of routing, energy management, and performance evaluation in this phase ensures that the network operates in an optimized and stable manner.
+
+\begin{algorithm}[H]
+\caption{Phase 3: Adaptive Routing and Connectivity-Aware Allocation}
+\begin{algorithmic}
+\STATE Initialize routing tables and resource blocks for all nodes
+\STATE Receive optimized action policy $\pi^*$ from Phase Two
+\FOR{each data packet to be transmitted}
+    \STATE Evaluate routing probability $P_{routing}$ for all neighbors
+    \STATE Compute composite link cost $C_{ij}$
+    \STATE Calculate local neighbor density $\mathcal{N}_i$
+    \STATE Assess Path Stability index $\Psi$
+    \FOR{each candidate neighbor $j$}
+        \STATE Check predicted residual energy $E_{res}^{new}$
+        \IF{$E_{res}^{new} < Threshold$}
+            \STATE Apply heavy penalty to $C_{ij}$ to avoid node failure
+        \ENDIF
+    \ENDFOR
+    \STATE Select the optimal path $Path^*$
+    \STATE Calculate preliminary power reduction $P_{tx}^{adj}$ based on congestion
+    \STATE Determine minimum safe power floor $P_{min\_safe}$ based on $\mathcal{N}_i$
+    \STATE Apply connectivity constraint to find final transmission power $P_{tx}^*$
+    \STATE Update physical layer with $P_{tx}^*$ to guarantee topology integrity
+    \STATE Execute data transmission along $Path^*$
+    \IF{link failure or severe degradation is detected}
+        \STATE Trigger local route repair using Reactive routing mechanisms
+    \ENDIF
+\ENDFOR
+\STATE Return optimized routing topology and constrained resource map
+\end{algorithmic}
+\end{algorithm}
+
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=1.1\textwidth]{figures/simulation.png}
+\caption{NS-3 Simulation Testbed and Evaluation Framework}
+\label{fig:simulation}
+\end{figure*}
+
+
+\section{Results And Evaluations}
+
+\subsection{Simulation Setup}
+
+We validate the behavior of our Cross-Layer Learning Architecture by simulating it in the Network Simulator 3, version 3.43. A heterogeneous network with nodes designed to constantly change movement is simulated as if on a real wireless sensor, in a geographical area of 200m x 200m. Nodes are placed randomly by the random rectangle position allocator. While moving, nodes’ speed is dictated by Random Waypoint Mobility Model, keeping the speeds uniformly distributed in between 5m/s to 15m/s. 
+
+Nodes are kept with a constant pause time of 1.0 second, which makes continuous topology switches contributing to link breakages of the network. The physical and MAC layer are assigned to IEEE 802.11b. The channel is defined to be YansWifiChannel with a propagation loss and delay, while the YansWifiPhy performs transmitting operations. The default base transmitting power is set to be 15.0 dBm, which will be auto-scaled down to the safe floor provided in our previous, e.g. 7.0 dBm, or boost to maximum level of 18.0 dBm, by our API based on the learned cross-layer interaction. 
+
+In order to quantify energy efficiency, we need to incorporate a BasicEnergySource in simulation and WifiRadioEnergyModel. Each node’s battery is set to start at a severely constrained capacity of 25.0 Joules. Energy consumption logs for continuous running through Transmission, reception and idle are logged respectively which we use rather than exact numerical definitions of the models we use in our mathematical definitions. The traffic model used in transmission is the traditional Constant Bit Rate through User Datagram Protocol - multiply concurrent flows and large amounts of 512-byte pacs of data are tested and pushed against each other at timeloswer intervals.
+
+Following the trend in the experiments, in order to precisely isolate and quantify the scope of improvement induced by our machine learning module, we lay out three-way comparisons in this experiment. The framework is evaluated against a baseline DSDV protocol, reflecting traditional, proactive table-driven routing with continuous stream updates to neighbours and stringent range of transmission power. The framework is also traced with respect to a baseline AODV protocol, representing standard, reactive on-demand routing using unchecked broadcast storms for a route request. Our proposed Cross-Layer Learning Framework utilises a reactive discovery similar to that of AODV to allow us to reduce the baseline overhead - but then overrides the MAC and physical layer behaviour with true learning, using Phase 2 Dynamic Reward Weighting and Phase 3 Connectivity-Aware Power Scaling.
+
+
+To eradicate bias either in terms of geography or with random number generator, we run three independent simulation runs and measures for every experimental configuration, each using distinct random seeds. We then average results from the three runs, recorded throughput, end-to-end delay, packet delivery ratio, overall energy consumption, total MAC-layer collisions, and communication overhead. Baseline density of fifty nodes is chosen so as to present a valid behavioural picture of the network in a moderately dense environment, before scaling up to test the bespoke protocols of this paper under extreme congestion.
+
+\subsection{Evaluation Metrics}
+
+The simulation of the next generation network is evaluated using these basic metrics, which are used alongside more detailed metrics to allow us to fairly assess the relative performance of our proposed routing scheme against our baseline protocols.
+
+Packet Delivery Ratio: The routing paths are tested by calculating the percentage of data packets that make it to their intended destinations against the total number generated.
+Throughput: Measured in Kilobits per second, indicates the effective rate of transmission, or the capacity of the network.
+Average end-to-end delay: This is monitored as packets move from source to destination to measure the performance of our random choice algorithm and queue management system.
+
+Resource efficiency is of course of greatest importance, since we are most concerned with battery drain. Average energy used per node: The number of Joules that were “burned” in various radio states. Used to validate the connectivity-aware power scaling logic we’ve proposed. MAC-layer congestion: Total collisions recorded, or total packet drops that occurred for trying to grab the channel at the same time as another node. Communication overhead: The number of routing control packets that were injected into the network. This metric shows how our proposed machine learning module reduces the broadcast storm that typical reactive routing suffers
+
+from. Computational overhead: The time taken to run the simulation, ensures that our learning algorithm isn’t too computationally intensive for the autonomous nodes.
+
+
+
+\subsection{Dataset Processing}
+
+Rather than evaluation on a static, pre-baked external dataset, we generate and process data on the fly in the NS-3 simulation to simulate actual temporal, realistic dynamics in networking. As the autonomous nodes scatter, move about wirelessly via the Random Waypoint model, and begin sharing Constant Bit Rate traffic, we begin generating raw telemetry for the network. This telemetry, what will ultimately get processed into feedback for the heuristic proposals, consists of raw readings on instantaneous energy use, physical layer SNRs, MAC-layer queue overall utilization, multi-hop latencies, etc.
+
+Since our cross-layer learning is predicated on feeding highly-weighted, augmented readings to reach real-time decisions about next hops and power-scaling, we transform this raw data, via continuous local processing done at each node respectively, into a full state vector representing battery state of health, congestion, and link reliability. To ensure the metrics are treated comparably by the machine learning algorithm, i.e. we do not have joules in the dataset outweighing milliseconds on orders of magnitude, we min-max normalize the raw data. This assures that all parameters are “between” the same math, and the dynamically-generated dataset is then used as a feed directly into our Phase Two reward function. This way, the network learns from experience, without needing historical training data to start!
+
+
+\subsection{Results and Discussions}
+
+To truly stress our new Cross-Layer Learning Architecture (SCLRP) we chose to run a wide variety of simulations in NS-3. We are actually trying to peek in on the network as it becomes progressively stressed from an engineering standpoint. We keep the network constant at a fixed density (50 nodes), and begin pouring more and more traffic load (CBR packets) into the network (from 500 to 1000 packets).
+
+Varying the traffic load is a good routing protocol stress test. As the packets hit the network the queues start to fill up at the MAC layer, contention increases on the channel, nodes begin to wear down their batteries more to service the bus at the data level. By “inspecting” the network through these 6 different levels of traffic (500/700/900/1100/1300/1500 packets), it does not take us long to see how the three of them differ typically with “Proactive” being the nasty hodgepodge of routing algorithms that artificially tries to use some kind of static/rigid predetermined state table, ie, classic DSDV. “Reactive” is a more aggressive AODV type reactive routing scheme. The comparison that follows compares our SCLRP against the above “end members” of the routing topology.
+\subsubsection{Comparative Performance Analysis with Existing Methods under Traffic Load}
+
+Throughput: Throughput is effectively; the actual rate of successful delivery of messages over a given communication channel. All protocols when traffic load increases! Baseline AODV gives the highest raw throughput from approximately 60 Kbps at 500 packets through to a total of 148.8 Kbps at the saturation value of 1500 packets. AODV is “flooding” the network continuously with Route Requests to force paths to be taken and back to be taken the fastest it can through the network for its nodes and does not care what the energy cost to its nodes in doing so.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/throughput_comp_packets.pdf}
+\captionof{figure}{Comparative Analysis of Network Throughput vs Traffic Load}
+\label{fig:throughput}
+\end{center}
+
+The Proposed SCLRP incurs a small delay penalty of 0.10 seconds to.18 seconds. A small price to pay for a little brainpower. Rather than blundering down the most direct path, the SCLRP learning module takes a split second to learn the state vector, check out the levels of neighboring batteries, and compute dynamic reward weights before routing. DSDV baseline enjoys a wildly unstable delay, fluctuating violently up to.35 seconds when packets wandering into routing loops generated by out of date topology tables.
+
+The packet Delivery ratio is indicative of how reliable the routing processes are. AODV baseline shines in this performance measure. Compared to other protocols, it sends approximately 78\% 82\% of its packets regardless of traffic generation rate. By cranking up the power all the way, AODV produces burly inflexible links that bully its packets across all the way to the dirtiest routers at a tremendous cost to network resources.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/delay_comp_packets.pdf}
+\captionof{figure}{Comparative Analysis of End-to-End Delay vs Traffic Load}
+\label{fig:delay}
+\end{center}
+
+
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/pdr_comp_packets.pdf}
+\captionof{figure}{Comparative Analysis of Packet Delivery Ratio vs Traffic Load}
+\label{fig:pdr}
+\end{center}
+
+Proposed SCLRP maintains a very stable PDR between 58\% and 66\% no matter how heavily loaded the network is. This is a decrease in raw reliability from AODV, but is an excellent number for a power constrained protocol. SCLRP does turn down the transmission power in order to save energy which obviously makes the links a little bit more fragile. The important thing is that the Connectivity Aware Power Scaling constraint keeps them from “waller off” into a disconnected state. DSDV will not survive the dynamic topology, tanking to a PDR of 14.6\% when heavily loaded.
+
+
+
+Energy consumption is the most crucial metric for examining the viability of an autonomous sensor network over the long term. As more and more traffic is pushed through the network, the baseline energy depletion per node increases on the whole for all three protocols.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/energy_comp_packets.pdf}
+\captionof{figure}{Comparative Analysis of Average Energy Consumption vs Traffic Load}
+\label{fig:energy}
+\end{center}
+
+This is precisely the metric we are keen to improve through the SCLRP proposed. While the AODV nodes compromise in their excess use of power for every transmission and are quickly depleted at higher loads, SCLRP nodes review their energy ratios via the dynamic state collection. They consume this intelligence by simply holding back if the battery status has slipped into a critical state. At this point the dynamic reward weighting will swing strongly towards energy conservation so that its effect dictates the mandate that the physical layer must tone down its transmission power immediately. The result is a tighter more constricted energy curve that extends the life of the network when compared with baseline.
+
+
+
+The collisions at the MAC layer are caused when more than one node tries to access the same portion of the wireless medium at the same time resulting in interchange between pulses that lead to packets being dropped. Naturally as the load increases from 500 packets to 1500 packets the contention for that channel grows exponentially leading to an upward trend in the collisions across the reactive networks.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/collisions_comp_packets.pdf}
+\captionof{figure}{Comparative Analysis of Packet Collisions vs Traffic Load}
+\label{fig:collisions}
+\end{center}
+
+The collision information draws our attention to the ferocity of the network environments. The baseline AODV is badly abused (peaking at 2214 at peak load) due to flooding its route-discovery. The localized of collisions causing bad congestion to form. Although the Proposed SCLRP also runs into collisions due to the tight 50-node topology (and peaks at about 1747 collisions), the queue-utilization tracking is making a concerted attempt to ameliorate the suffering. The ability to dynamicallykey-route them with penalizing its routes providing a transit though a highly congested MAC queue allows the SCLRP to compensate and noiselessly re-route towards load-bearing alternate geographic paths instead of catastrophic dead ends.
+
+
+
+Communication Overhead tracks the total number of routing control packets injected into the network, i.e. the final word on efficient protocol usage.
+
+The baseline AODV is quite poorly behaved in this regard to achieve its ns/s throughput and PDR, it generates quite a number of routing control packets “a-op-a-sending” a broadcast storm. At a 1500-packet load AODV flooded the network with a staggering 8492 control packets discovering and maintaining routes.
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/overhead_comp_packets.pdf}
+\captionof{figure}{Comparative Analysis of Communication Overhead vs Traffic Load}
+\label{fig:overhead}
+\end{center}
+
+Suppressing this overhead is the crowning achievement of the Proposed SCLRP architecture. By depending upon a very, very local algorithm of Q-learning and sharing just enough, just normalized, vectors with immediate neighbors, SCLRP escapes the broadcast storm. In the same 1500 packet load as before, SCLRP needed only 3300 packets to manage the network! That is an incredible 60\% less communication overhead than AODV. By radically shutting up the network, SCLRP preserves precious channel bandwidth for the data that need to get through and the poor little autonomous nodes don’t waste any energy on pointless routing updates.
+
+\subsubsection{Performance Evaluation of the Proposed Protocol under Traffic Load}
+
+While we showed we achieved a much greater performance with respect to the baseline in the previous section, it is similarly important to isolate the internal behaviour of the Cross-Layer Learning Architecture, SCLRP, from the baseline. In the following experiment, sans baseline data, we observe how the machine learning module of the framework scales resources internally, and manages queue congestion, and how it modifies it’s routing policies as it pushes the network with packets, scaling from a moderate load of 500 packets to an aggressive load of 1500 packets. The following isolated analysis reflects the protocol’s autonomous adaptability in a dense environment (50 nodes).
+
+
+
+From isolated observations of throughput we see the distinct pace of the proposed framework. It paces it’s data generation near cautiously, at 500 packets, the network creates an average throughput of roughly 27.1 Kbps with respect to the baseline traffic load. The throughput slowly climbs as the factor of traffic generation is increased. The network throughput hits an average of 47.4 Kbps after 1100 packets, and roughly peaks at 57.4 Kbps under the maximum 1500 packets. The protocol identifies stable routes and intelligently pushes more data as traffic demand increases.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/throughput_packets.pdf}
+\captionof{figure}{Isolated Network Throughput of SCLRP vs Traffic Load}
+\label{fig:sclrp_throughput}
+\end{center}
+
+However, above a certain load the throughput flattens out. This isn’t representative of failure, however - it is a feature of the cross-layer learning module. It’s better not to hammer packets through a failing channel, and the dynamic reward weighting begins to reduce the transmission power and so on. It weighs node and queue stability algorithms more heavily than raw speed at full load, ensuring that the system stays functional, rather than simply cracking under the pressure of data congestion.
+
+
+The end-to-end delay represents how much work the data packets themselves do while traversing our proposed architecture. At no packet traffic, the average delay is 0.127 seconds measured; with 900 packets and with 1100 packets the delay of the packets naturally rises average of 0.146 seconds - stress tested with 1500 packets we can only manage 0.153 as an average for delivery time.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/delay_packets.pdf}
+\captionof{figure}{Isolated End-to-End Delay of SCLRP vs Traffic Load}
+\label{fig:sclrp_delay}
+\end{center}
+
+This slight bump in latency is a function of the protocol’s intelligence. With more data on the wire, the local queues at each sensor node begin to fill up. The Phase Two Q-learning algorithm makes note of this trend and purposefully causes packets to “wait,” or makes the decision to reroute packets around the hotspots via alternative routes that are slightly larger geohops in length. While this intelligent route-shifting does tack on another fraction of a millisecond to the total time it takes to transmit a packet, it prevents catastrophic packet drops.
+
+
+The Packet Delivery Ratio is a good indication of the framework’s routing confidence. The SCLRP enjoys remarkably steady packet delivery ratio curve despite having three times the traffic on it. At 500 packets, it successfully delivers an average of 63.0\% of its traffic. Even when 1500 packets are being sent across the grid, the network is still delivering a respectable 61.0\% of the packets.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/pdr_packets.pdf}
+\captionof{figure}{Isolated Packet Delivery Ratio of SCLRP vs Traffic Load}
+\label{fig:sclrp_pdr}
+\end{center}
+
+The extraordinary stability of SCLRP derives from the Phase Three Connectivity-Aware Power Scaling constraint. In a normal power-saving protocol increased collisions would force nodes to aggressively reduce their transmission power and inadvertently make it worse for themselves, breaking the PDR. SCLRP maintains a strict minimum safe power floor based on neighbour density to ensure that even jam-packed networks have a set of routed paths and that the nodes are still physically layer connected.
+
+
+Energy consumption plots the average Joule depletion across the sensor nodes, inverse representation of the real world consequence incurred when sending and receiving data. At the base 500 packet load the nodes spend on average 18.13 Joules, before as the physical layer is squeezed into dealing with, transmitting, and receiving, higher volumes, the energy curve trends to 18.26 enact on the 1300 packet graph.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/energy_packets.pdf}
+\captionof{figure}{Isolated Average Energy Consumption of SCLRP vs Traffic Load}
+\label{fig:sclrp_energy}
+\end{center}
+
+The true robustness of the framework is seen in how tightly controlled this energy curve is. A careful inspection of the Q-learning actions reveals that once the relative energy ($R_e$) of the nodes starts to drop when traffic is heavy, the dynamic weighting of rewards passes from the “Balanced Mode” to “Critical Mode”. Heavy penalties for high power transmission force the network into a hard energy saving regime and effectively prevents nodes from running down their 25.0 Joule batteries too soon.
+
+
+
+
+
+MAC-layer collisions are, of course, due in a real physical sense. With 50 nodes secured into a 200m x 200m area, the shared wireless channel is every bit as susceptible to collision. At the lightest load, we see an average of 781 dropped packets from collision. As we ramp the injection rate to 1500 packets, the same contention shows, with an average of 1585 collisions.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/collision_packets.pdf}
+\captionof{figure}{Isolated Packet Collisions of SCLRP vs Traffic Load}
+\label{fig:sclrp_collisions}
+\end{center}
+
+A channel collision will occur when more than one packet is attempting to be sent. The SCLRP would grow exponentially with heavy loads if this were not mitigated by the architecture. If our logic are static, collisions would grow at an exponential rate with heavy loads. The link quality and how queued packets are, must be continuously updated for high-interference zones. A link with interference should not be used. Utilizing the softmax probability function to turn away from links that are unstable, it “spreads” the link probabilities across the topology so that the channel can be treated linearly.
+
+
+Communication Overhead is essentially a measure of the number of localized control packets the learning module generates to keep its state known. At a 500 packet load, nodes form their first Q-table with an exchange of 1508 state vectors. As the dynamics of the environment dictate recalculating the route with regards to where packets are sent, the number of control packets to do so peaks at an average of 3017 control packets at max load.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/overhead_packets.pdf}
+\captionof{figure}{Isolated Communication Overhead of SCLRP vs Traffic Load}
+\label{fig:sclrp_overhead}
+\end{center}
+
+This overhead is the necessary computational investment required to sustain an autonomous system. Rather than relying on global network flooding, the proposed architecture only exchanges normalized state vectors with single-hop neighbors. This localized sharing ensures that even at absolute peak traffic, the control packet generation remains remarkably low. Consequently, the network preserves the vast majority of its bandwidth for actual data transmission, validating the efficiency of the cross-layer learning design.
+
+\subsubsection{Performance Analysis under Node Density Variation}
+
+To fully understand how well the SCLRP system scalability and geographical adaptability function together, we performed a second round of simulations with variable network densities. In this case the rate of traffic generated packets was held constant, at a reasonable number of 500 packets, whilst the number of autonomous sensor nodes dropped to the geographic area of $200m \times 200m$ was increased from 50 nodes to a severely congested 100 nodes. With each node in such close proximity to one another, the interference of transmitting radios is aggravated, and increases excessively. We learn how wildly channel and MAC-layer contention becomes, along with by far the greatest percentage of overhead energy wasted on “overhearing” messages.
+\vspace{1em}
+
+
+An analysis of the throughput of the network shows that the delivery ratio increases as the density of the nodes increases: at 50 nodes (the minimum density used in simulations) the throughput is a moderate 27.1 Kbps. A larger simulation with more nodes yields a factor of 4.8 at 75.7 Kbps with 70 nodes, and at maximum density (100 nodes), the throughput is some 129.7 Kbps.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/throughput_nodes.pdf}
+\captionof{figure}{Network Throughput of SCLRP vs Node Density}
+\label{fig:density_throughput}
+\end{center}
+
+This aggressive increase in throughput highlights the framework's ability to exploit topological density. Rather than being choked by the sheer number of nodes, the SCLRP’s Q-learning algorithm views the added density as an expanded pool of candidate relay paths. By utilizing the softmax transition probabilities, the protocol intelligently distributes the 500-packet traffic load across multiple stable, independent routes simultaneously, effectively maximizing the available network capacity.
+
+\vspace{1em}
+
+
+The end-to-end delay metric exposes the computational and multi-hop latency introduced by scaling the network topology. At 50 nodes, the average packet requires roughly 0.127 seconds to reach its destination. As the density increases to 70 and 80 nodes, the delay remains relatively stable, hovering around 0.141 to 0.147 seconds. However, as the network pushes toward extreme density at 90 and 100 nodes, the latency spikes up to an average of 0.194 seconds.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/delay_nodes.pdf}
+\captionof{figure}{End-to-End Delay of SCLRP vs Node Density}
+\label{fig:density_delay}
+\end{center}
+
+This latency trend perfectly illustrates the physical realities of dense wireless routing. Up to 80 nodes, the learning module successfully finds fast, reliable paths. Beyond that point, the $200m \times 200m$ area becomes severely congested. To prevent packets from being dropped due to collisions, the algorithm intentionally forces packets to wait longer in the MAC-layer queues (queue backoff) until the channel clears. This localized waiting period adds fractional delays to each hop, accumulating into the higher end-to-end delay observed at 100 nodes.
+
+\vspace{1em}
+
+
+The Packet Delivery Ratio exhibits a fascinating parabolic arc under varying node densities. Initially, as the network scales from 50 to 70 nodes, the PDR improves, rising from 63.0\% to a peak of approximately 65.2\%. However, as the density continues to climb past 80 nodes, the reliability curve inverts, dropping steadily until it reaches a low of 57.3\% at the maximum 100-node density.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/pdr_nodes.pdf}
+\captionof{figure}{Packet Delivery Ratio of SCLRP vs Node Density}
+\label{fig:density_pdr}
+\end{center}
+
+The initial rise in PDR confirms that adding a moderate number of relay nodes patches geographic "dead zones," providing the learning module with highly reliable, short-distance link options. Conversely, the subsequent drop at 90 and 100 nodes reflects the unavoidable limitations of the IEEE 802.11 MAC layer. At such extreme proximity, hidden terminal problems and signal overlapping become so severe that even intelligent power scaling cannot prevent all packet loss. Nonetheless, maintaining a nearly 58\% PDR in such a chaotic environment proves the SCLRP's resilience.
+
+\vspace{1em}
+
+
+Tracking energy depletion across density variations reveals the hidden cost of participating in a crowded network. At 50 nodes, the average energy consumption sits tightly at 18.13 Joules. As the environment becomes increasingly packed, the energy curve steadily ascends, crossing 18.37 Joules at 70 nodes and reaching 18.55 Joules when the network hits 100 nodes.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/energy_nodes.pdf}
+\captionof{figure}{Average Energy Consumption of SCLRP vs Node Density}
+\label{fig:density_energy}
+\end{center}
+
+This rise in consumption is largely driven by the "overhearing" phenomenon. In a dense topology, every time a node transmits, dozens of nearby nodes must briefly power up their receiver circuits to evaluate if the packet is meant for them, draining residual energy. Fortunately, the SCLRP's dynamic reward weighting detects this accelerated battery drain. The framework reacts by aggressively minimizing the base transmission power ($P_{tx}^*$) across the network, successfully preventing the average consumption from spiraling out of control.
+
+\vspace{1em}
+
+
+The collision metric provides a stark visualization of channel contention. Packing more wireless radios into a fixed physical space guarantees interference. At 50 nodes, the framework manages to keep collisions relatively low at an average of 781 drops. However, the collision count grows exponentially as density increases, skyrocketing to 2699 at 70 nodes and peaking at roughly 6896 collisions at the 100-node density limit.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/collisions_nodes.pdf}
+\captionof{figure}{Packet Collisions of SCLRP vs Node Density}
+\label{fig:density_collisions}
+\end{center}
+
+While these numbers appear high, they represent a highly suppressed collision rate compared to standard reactive protocols. In a blind AODV network, 100 nodes broadcasting route requests simultaneously would result in a catastrophic network collapse. The SCLRP avoids total failure by utilizing its queue-utilization tracking ($U_i$). When a localized cluster of nodes experiences high collisions, the Q-learning agent assigns a massive link-cost penalty to that zone, forcing subsequent traffic to geographically route around the interference hotspot.
+
+\vspace{1em}
+
+
+Communication Overhead evaluates the scalability of the protocol's intelligence mechanisms. The exchange of Q-learning state vectors generates routing control packets. At 50 nodes, this localized sharing generates an efficient 1508 control packets. Because every node must exchange state updates with its single-hop neighbors, the overhead scales proportionally with the density, reaching an average of 12,955 control packets at 100 nodes.
+
+\begin{center}
+\includegraphics[width=1.0\linewidth]{figures/overhead_nodes.pdf}
+\captionof{figure}{Communication Overhead of SCLRP vs Node Density}
+\label{fig:density_overhead}
+\end{center}
+
+This is the inherent scalability trade-off of maintaining cross-layer intelligence. As the neighbor density ($\mathcal{N}_i$) of each node drastically expands, the volume of periodic state exchanges natively multiplies. However, because the SCLRP strictly forbids multi-hop flooding for these updates—restricting communication exclusively to immediate neighbors—the network avoids broadcasting infinite loops. This ensures that the generated overhead directly contributes to optimizing the topology, rather than blindly saturating the channel.
+
+
+
+
+
+
+
+\section{Conclusion}
+
+In this paper we proposed Cross-Layer Learning Architecture (SCLRP) to deal with the characteristics of an energy constrained, dynamically and ever-changing topology and congestion channel problem in WSN. Employing physical layer metrics, MAC-layer queue utilization and network-layer routing into a single state vector converts routing from governed metric defined to an intelligent autonomous system. Extensive simulation using NS-3 clearly demonstrates that our Q-learning driven can significantly outperform the common baseline protocols.
+
+Results showed a substantial increase in the lifetime of the WSN, with dynamic reward weightings pulled towards energy preservation as battery levels decrease. The localized state exchange resulted in a bandwidth saving of up to 60\% of communication overhead in comparison to reactive flooding which freed up the channel. This does not come without a small price of sacrificing some raw throughput from the introduction of intelligent computational power and slight increase of the number of packets traversing the network taking a fractionally longer time to travel through it but can guarantee stability and competitive packet delivery ratio by establishing solid connectivity through extreme traffic loads and numerous nodes. Overall SCLRP is a scalable WSN approach.
+
+\section{Future Work}
+
+While the Cross-Layer Learning Architecture was shown to deliver increased lifetime and routing-compression, further work is required. Improvements in the intelligence module to a more complex form. The Q-learning implemented allows for HDL, however the state-action space grows exponentially as network parameters increase. Moving to a DRL methodology such as DQN will allow nodes to digest continuous state vectors of higher dimension more intelligently. The simulation environment assumes very basic 2d Random Waypoint mobility models, extending this towards high-velocity, 3d mobility mixture for Ad-Hoc networks, such as swarm UAV networks facilitating high-bandwidth communication, or Transport Ad-Hoc networks facilitating V2V communication in vehicular-event networks.
+
+One of the most vital areas of future work, will be the amelioration of the robust security phase, to augment the cross-layer state collection. Dynamic discovery of malicious nodes executing black-hole and energy-exhaustion attacks will be vital to building this network. Finally, although the NS-3 simulations are certainly a rigorous test scenario, the deployment of SCLRP on more physical, low-resource hardware is vital to determining actual metrics of processing-latency, power-draw of hardware, and resiliency toward environmental interference.
+
+
+
+\section*{Declarations}
+\subsection*{Ethical Approval}
+This manuscript reports studies that do not involve human participants, human data, human tissue, or animals.
+
+\subsection*{Conflict of Interest}
+The authors have no conflict of interest to declare that are relevant to the content of this article.
+
+\subsection*{Authors' Contributions}
+S. Gopikrishnan contributed to the conceptualization, Formal analysis, drafting the original manuscript, and designing the experimental protocols. Author-2 was responsible for Conceptualization, methodology, software implementation, and dataset curation. Author3 contributed to conceptualization, supervision, and in-depth analysis of the experimental results. Author-3 handled the review and editing of the final draft, as well as the overall validation of the study results.
+
+
+\subsection*{Funding}
+The authors did not receive financial support from any organization for the submitted work.
+
+\subsection*{Availability of data and materials}
+Data sharing is not applicable to this article, as no new data were created or analyzed in this study.
+
+\subsection*{Acknowledgment}
+We acknowledge that the hardware utilized in this research for evaluation is a part of the Intel IoT Center for Excellence, VIT-AP University. 
+\nocite{B1,B2,B3,B4,B5,B6}
+
+
+\bibliographystyle{cas-model2-names}
+\bibliography{references}
+
+
+\end{document}
+

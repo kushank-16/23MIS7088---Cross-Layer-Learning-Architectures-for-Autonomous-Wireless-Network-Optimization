@@ -1,0 +1,26 @@
+\documentclass[tikz, border=10mm]{standalone}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.17}
+\begin{document}
+\begin{tikzpicture}
+    \begin{axis}[
+        width=20cm, height=15cm,
+        tick label style={font=\fontsize{24}{28}\selectfont},
+        label style={font=\fontsize{24}{28}\selectfont},
+        title style={font=\fontsize{24}{28}\selectfont, pad=15pt},
+        title={Throughput vs Traffic Load},
+        xlabel={Traffic Load (Packets)},
+        ylabel={Throughput (Kbps)},
+        xtick={500, 700, 900, 1100, 1300, 1500},
+        legend style={font=\fontsize{20}{24}\selectfont, at={(0.02,0.98)}, anchor=north west},
+        ymajorgrids=true, xmajorgrids=true, grid style=dashed
+    ]
+        \addplot [mark=*, color=teal, line width=3pt] coordinates {(500,27.13) (700,36.07) (900,45.15) (1100,47.49) (1300,56.66) (1500,57.46)};
+        \addlegendentry{Proposed SCLRP}
+        \addplot [mark=square*, color=blue, line width=2pt, dashed] coordinates {(500,63.32) (700,83.59) (900,85.46) (1100,103.75) (1300,105.39) (1500,132.28)};
+        \addlegendentry{AODV}
+        \addplot [mark=triangle*, color=red, line width=2pt, dashdotted] coordinates {(500,11.08) (700,14.96) (900,18.96) (1100,22.87) (1300,28.1) (1500,32.15)};
+        \addlegendentry{DSDV}
+    \end{axis}
+\end{tikzpicture}
+\end{document}
